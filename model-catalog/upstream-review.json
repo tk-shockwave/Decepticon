@@ -78,9 +78,9 @@
     "gemini/gemini-3.7-flash": {
       "upstream_key": "gemini/gemini-3.7-flash",
       "fields": {
-        "input_cost_per_token": 7.5e-07,
-        "output_cost_per_token": 3.75e-06,
-        "cache_read_input_token_cost": 7.5e-08,
+        "input_cost_per_token": 1.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "cache_read_input_token_cost": 1.5e-07,
         "max_input_tokens": 1048576,
         "max_output_tokens": 65536,
         "mode": "chat"
@@ -1527,8 +1527,8 @@
   ],
   "upstream_source": {
     "repository": "BerriAI/litellm",
-    "commit": "799bd405ad70c08090be1f5c863d24f887cee73d",
+    "commit": "7b6f0cff32b67f23665f0afb536bed5df593f505",
     "path": "model_prices_and_context_window.json",
-    "sha256": "e18eaae05a8ccf5fb8a4475b21d97c9e7f88354e5c225f06e0001fd3ed8d9bfb"
+    "sha256": "2b3ce73ecfc92d5e55a43554cc6f7f16f165d29781fd482ab25163785f478d42"
   }
 }
